@@ -1,0 +1,11 @@
+# YOLO soccer ball dataset config
+# Paths are relative to this file's directory unless absolute.
+
+path: ../dataset
+train: images/train
+val: images/val
+test: images/test  # optional; omit from train command if empty
+
+nc: 1
+names:
+  0: ball

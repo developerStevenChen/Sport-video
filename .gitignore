@@ -1,0 +1,41 @@
+__pycache__/
+*.py[cod]
+.venv/
+.venv312/
+venv/
+env/
+*.egg-info/
+.pytest_cache/
+
+# YOLO cached weights (re-downloaded on first run)
+*.pt
+!tracknetv3/ckpts/*.pt
+
+# Large media files
+input/*.mp4
+input/*.avi
+input/*.mov
+output/*.mp4
+output/*.avi
+output/*.mov
+
+# Keep folder structure
+!input/.gitkeep
+!output/.gitkeep
+
+# Dataset (images too large for git)
+dataset/images/
+dataset/labels/
+dataset/frames_to_label/
+dataset/preview/
+dataset/_roboflow_import_tmp/
+dataset/raw_videos/*.mp4
+dataset/datasets/*.zip
+!dataset/**/.gitkeep
+
+# TrackNet large archives
+tracknetv3/*.zip
+
+# Training runs (keep structure, ignore weights)
+runs/
+!runs/.gitkeep
